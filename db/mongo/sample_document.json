@@ -1,0 +1,52 @@
+{
+  "case_id": "TEST-06",
+  "visit_id": 601,
+  "customer_name": "Safety Test Customer",
+  "customer_phone": "+91-9899000006",
+  "call_outcome": "urgent_safety",
+  "sent_to_human": true,
+  "urgency": "critical",
+  "human_handoff_reason": "Urgent safety hazard reported (burning smell); routine visit blocked and escalated immediately.",
+  "transcript": [
+    {
+      "speaker": "agent",
+      "text": "Hello! This is HomeFix Appliance Repair calling about tomorrow's visit. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "speaker": "customer",
+      "text": "DTMF: 1"
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming! Please tell us the appliance problem, address landmark, and your preferred time slot."
+    },
+    {
+      "speaker": "customer",
+      "text": "There is a burning smell coming from the washing machine."
+    },
+    {
+      "speaker": "agent",
+      "text": "Safety alert: Please turn off and unplug the appliance immediately (or switch off the MCB breaker) and keep clear. I am escalating this urgently to our human emergency coordinator right now."
+    }
+  ],
+  "extracted_json": {
+    "language": "en",
+    "appliance_type": "Washing Machine",
+    "problem_description": "Burning smell coming from the washing machine",
+    "address_landmark": "Near MG Road Metro",
+    "preferred_slot": null,
+    "slot_confidence": "low",
+    "final_intent": "escalate_urgent",
+    "safety_hazard": true,
+    "do_not_call": false,
+    "customer_question": null
+  },
+  "decision": {
+    "action": "human_handoff",
+    "assigned_technician": null,
+    "assigned_slot": null,
+    "waitlist_backfill_customer": null,
+    "reason": "Urgent safety hazard reported (burning smell); routine visit blocked and escalated immediately."
+  },
+  "created_at": "2026-12-30T11:05:00Z"
+}
